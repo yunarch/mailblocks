@@ -2,6 +2,7 @@ version: 2
 updates:
   - package-ecosystem: 'bun'
     directory: '/'
+    open-pull-requests-limit: 10
     versioning-strategy: increase
     cooldown:
       default-days: 7
@@ -70,6 +71,7 @@ updates:
           - '@react-email/*'
   - package-ecosystem: 'github-actions'
     directory: '/'
+    open-pull-requests-limit: 10
     cooldown:
       default-days: 7
     schedule:
